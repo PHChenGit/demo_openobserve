@@ -1,0 +1,19 @@
+filebeat.inputs:
+- type: filestream
+  id: edge-logs
+  enabled: true
+  paths:
+    - /mnt/edge-logs/*.log
+
+setup.kibana:
+  host: "http://kibana:5601"
+
+output.elasticsearch:
+  hosts: ["http://zincsearch:5080/api/default/"]
+  username: "admin@example.com"
+  password: "Password123!"
+  allow_older_versions: true
+  
+  # OpenObserve compatibility: Disable ILM and Template management
+  setup.ilm.enabled: false
+  setup.template.enabled: false

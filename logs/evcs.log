@@ -1,0 +1,11 @@
+INFO:test.cpp: 123 : This is a test log message
+INFO:test.cpp: 1766585141 : New log message for testing ingestion
+INFO:test.cpp: 1766586012 : PAO HSUN - Information message
+WARN:main.c: 1766586012 : PAO HSUN - Warning: Low memory
+ERROR:network: 1766586012 : PAO HSUN - Error: Connection breakdown
+DEBUG:kernel: 1766586012 : PAO HSUN - Debug: Stack trace 0xA1B2
+INFO:test.cpp: 1766586526 : PAO HSUN - Post-restart verification
+INFO:test.cpp: 1766586933 : PAO HSUN - Retry Information message
+WARN:main.c: 1766586933 : PAO HSUN - Retry Warning: Low memory
+ERROR:network: 1766586933 : PAO HSUN - Retry Error: Connection breakdown
+DEBUG:kernel: 1766586933 : PAO HSUN - Retry Debug: Stack trace 0xA1B2
